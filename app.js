@@ -7,9 +7,8 @@ const F=[
  {k:'game',t:'מגדל אור, מבית מינימרקט אור',d:'משחקים ממותגים לסופרמרקט שכונתי, בצבעים ובלוגו של העסק.',img:'assets/poster/game-minimarket.jpg',u:'https://bensharafi7-sys.github.io/minimarket-or/'},
  {k:'price',t:'מחירון משחקים לעסקים',d:'בסיס ₪1,200 · דמויות ₪2,200 · פרימיום ₪4,400. מבצע עד 18.10.2026.'}]},
 {id:'songs',t:'שירים אישיים',ico:'🎵',cov:[],items:[],soon:true},
-{id:'videos',t:'סרטוני AI',ico:'🎬',cov:['assets/poster/medela-he.jpg','assets/poster/aceaf-trailer-v1.jpg','assets/poster/efratushka-clip.jpg'],items:[
+{id:'videos',t:'סרטוני AI',ico:'🎬',cov:['assets/poster/medela-he.jpg','assets/poster/efratushka-clip.jpg','assets/poster/bedtime-story.jpg'],items:[
  {k:'video',t:'Medela: פרסומת',d:'סרטון פרסומת למותג Medela.',f:'medela-he'},
- {k:'video',t:'Ace-Af: טריילר',d:'טריילר קולנועי לשיר.',f:'aceaf-trailer-v1'},
  {k:'video',t:'אפרתושקה: קליפ',d:'קליפ אנימציה מלא לדמות אפרתושקה.',f:'efratushka-clip'},
  {k:'video',t:'סיפור לפני השינה',d:'סרטון רגשי בסגנון קולנועי.',f:'bedtime-story'},
  {k:'video',t:'יום הולדת מסבתא',d:'ברכת יום הולדת מרגשת בסגנון קולנועי.',f:'birthday-grandma'},
