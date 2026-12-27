@@ -6,16 +6,19 @@ const F=[
  {k:'game',t:'אפרתושקה: מסיבת הקסם',d:'משחק דפדפן צבעוני לילדים, עם עולמות, חברי קסם וחנות כוכבים.',img:'assets/poster/game-efratushka.jpg',u:'https://bensharafi7-sys.github.io/efratushka-game/'},
  {k:'game',t:'מגדל אור, מבית מינימרקט אור',d:'משחקים ממותגים לסופרמרקט שכונתי, בצבעים ובלוגו של העסק.',img:'assets/poster/game-minimarket.jpg',u:'https://bensharafi7-sys.github.io/minimarket-or/'},
  {k:'price',t:'מחירון משחקים לעסקים',d:'בסיס ₪1,200<br>דמויות ₪2,200<br>פרימיום ₪4,400'}]},
-{id:'voice',t:'קול מן השמיים',ico:'🎙️',cov:['assets/poster/kol-min-hashamayim.jpg','assets/poster/birthday-grandma.jpg','assets/poster/grandma-story-v2.jpg'],items:[
+{id:'voice',t:'קול מן השמיים',ico:'🎙️',cov:['assets/poster/kol-wedding-bride.jpg','assets/poster/kol-wedding-balloons.jpg','assets/poster/kol-wedding-groom.jpg'],items:[
  {k:'price',t:'מחיר רגיל',d:'₪1,800 עד דקה הקלטה. שיבוט קול והודעות קול רגשיות לזיכרון, לברכות ולאירועים.'},
- {k:'video',t:'קול מן השמיים',d:'להפוך געגוע לרגע בלתי נשכח: הודעת קול מרגשת מהאנשים שאוהבים.',f:'kol-min-hashamayim',src:M+'kol_ad_serious_mika_v3n_pride_B.mp4'},
- {k:'video',t:'יום הולדת מסבתא',d:'ברכת יום הולדת מרגשת בסגנון קולנועי.',f:'birthday-grandma'},
- {k:'video',t:'הסיפור של סבתא',d:'סרטון זיכרון אישי.',f:'grandma-story-v2'}]},
+ {k:'video',t:'תיעוד חתונה: ברכה מסבתא',d:'רגע אמיתי מחתונה — הכלה שומעת את הקול של סבתא שלה.',f:'kol-wedding-bride'},
+ {k:'video',t:'תיעוד חתונה: ברכה מאמא',d:'רגע אמיתי מתחת לחופה — ברכה מרגשת מאמא.',f:'kol-wedding-balloons'},
+ {k:'video',t:'תיעוד חתונה: ברכה לחתן בחופה',d:'תיעוד אמיתי מהחופה — הודעת קול מרגשת לחתן.',f:'kol-wedding-groom'},
+ {k:'video',t:'קול מן השמיים: סרטון תדמית',d:'להפוך געגוע לרגע בלתי נשכח: הצצה לשירות קול מן השמיים.',f:'kol-min-hashamayim',src:M+'kol_ad_serious_mika_v3n_pride_B.mp4'}]},
 {id:'songs',t:'שירים אישיים',ico:'🎵',cov:[],items:[],soon:true},
 {id:'videos',t:'סרטוני AI',ico:'🎬',cov:['assets/poster/medela-he.jpg','assets/poster/efratushka-clip.jpg','assets/poster/bedtime-story.jpg'],items:[
  {k:'video',t:'Medela: פרסומת',d:'סרטון פרסומת למותג Medela.',f:'medela-he'},
  {k:'video',t:'אפרתושקה: קליפ',d:'קליפ אנימציה מלא לדמות אפרתושקה.',f:'efratushka-clip'},
  {k:'video',t:'סיפור לפני השינה',d:'סרטון רגשי בסגנון קולנועי.',f:'bedtime-story'},
+ {k:'video',t:'יום הולדת מסבתא',d:'ברכת יום הולדת מרגשת בסגנון קולנועי.',f:'birthday-grandma'},
+ {k:'video',t:'הסיפור של סבתא',d:'סרטון זיכרון אישי.',f:'grandma-story-v2'},
  {k:'video',t:'מינימרקט אור: פרסומת',d:'סרטון פרסומת לעסק עם המשחק הממותג.',f:'minimarket-or-v2'},
  {k:'video',t:'גיבור העסק',d:'סרטון תדמית למשחק ממותג.',f:'business-hero-v4'},
  {k:'video',t:'אפרתושקה: המשחק',d:'סרטון קצר שמציג את המשחק.',f:'efratushka-game-stars'}]},
